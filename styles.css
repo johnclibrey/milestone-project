@@ -1,0 +1,10 @@
+.project {
+text-align: center;
+padding: 20px;
+}
+
+.project-img {
+max-width: 100%;
+height: auto;
+border-radius: 10px;
+}
